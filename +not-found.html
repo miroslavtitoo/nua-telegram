@@ -1,4 +1,18 @@
-<!DOCTYPE html><html  lang="ru"><head><title data-rh="true">NUA · пространство заботы</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"/><meta name="theme-color" content="#F8F6F6"/><meta name="robots" content="noindex,nofollow"/><meta name="referrer" content="no-referrer"/><script src="https://telegram.org/js/telegram-web-app.js?64"></script><style id="expo-reset">#root,body,html{height:100%}body{overflow:hidden}#root{display:flex}</style><style>html,body{margin:0;padding:0;background:#F8F6F6;overscroll-behavior:none;}html,body,#root{height:var(--nua-viewport,100dvh);width:100%;overflow:hidden;}input,textarea{font-size:16px!important;}*:focus-visible{outline:2px solid #FF527C;outline-offset:3px;}input:focus,textarea:focus{outline:none;}body{-webkit-tap-highlight-color:transparent;}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}</style><style id="react-native-stylesheet">[stylesheet-group="0"]{}
+<!DOCTYPE html><html  lang="ru"><head><title data-rh="true">YÖZ · Мой уход</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"/><meta name="theme-color" content="#F8F6F6"/><meta name="robots" content="noindex,nofollow"/><meta name="referrer" content="no-referrer"/><script src="https://telegram.org/js/telegram-web-app.js?64"></script><style id="expo-reset">#root,body,html{height:100%}body{overflow:hidden}#root{display:flex}</style><style>html,body{margin:0;padding:0;background:#F8F6F6;overscroll-behavior:none;}html,body,#root{height:var(--nua-viewport,100dvh);width:100%;overflow:hidden;}input,textarea{font-size:16px;}*:focus-visible{outline:2px solid #FF527C;outline-offset:3px;}input:focus,textarea:focus{outline:none;}body{-webkit-tap-highlight-color:transparent;}
+              #passport-name-field::after,#skin-thumb::after,#passport-saving-light::after{
+                content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.65;
+              }
+              #passport-name-field::after{box-shadow:0 0 16px 2px rgb(253 89 128 / 15%)}
+              #skin-thumb::after{box-shadow:0 0 9px 2px rgb(255 255 255 / 32%)}
+              #passport-skin-glass{-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+              #passport-saving-light::after{border-radius:100%;box-shadow:0 0 13px 2px rgb(255 231 215 / 35%)}
+              @keyframes passport-light{0%,100%{opacity:.42}50%{opacity:1}}
+              @media(prefers-reduced-motion:no-preference){
+                #passport-name-field:focus-within::after,#skin-thumb::after,#passport-saving-light::after{
+                  animation:passport-light 2.4s ease-in-out infinite;
+                }
+              }
+              @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}</style><style id="react-native-stylesheet">[stylesheet-group="0"]{}
 body{margin:0;}
 button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0;}
 html{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(0,0,0,0);}
@@ -20,6 +34,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1j16mh1{border-bottom-left-radius:100%;border-bottom-right-radius:100%;border-top-left-radius:100%;border-top-right-radius:100%;}
 .r-1jkafct{border-bottom-left-radius:2px;border-bottom-right-radius:2px;border-top-left-radius:2px;border-top-right-radius:2px;}
 .r-1jyn79y{border-bottom-color:rgba(0,150,136,1.00);border-left-color:rgba(0,150,136,1.00);border-right-color:rgba(0,150,136,1.00);border-top-color:rgba(0,150,136,1.00);}
+.r-1llaxt6{border-bottom-left-radius:30px;border-bottom-right-radius:30px;border-top-left-radius:30px;border-top-right-radius:30px;}
 .r-1pcd2l5{padding:20px;}
 .r-1phboty{border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:solid;}
 .r-1q9bdsx{border-bottom-left-radius:12px;border-bottom-right-radius:12px;border-top-left-radius:12px;border-top-right-radius:12px;}
@@ -57,6 +72,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1mmae3n{padding-bottom:12px;padding-top:12px;}
 .r-1ntr0p{padding-left:5px;padding-right:5px;}
 .r-1rsorjc{padding-left:36px;padding-right:36px;}
+.r-1ubuhtd{padding-left:10px;padding-right:10px;}
 .r-1yd117h{padding-bottom:7px;padding-top:7px;}
 .r-3o4zer{padding-left:12px;padding-right:12px;}
 .r-cxgwc0{padding-left:24px;padding-right:24px;}
@@ -141,6 +157,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1b43r93{font-size:14px;}
 .r-1c6unfx{forced-color-adjust:none;}
 .r-1c85bru{width:270px;}
+.r-1cb9uk2{box-shadow:0px 4px 18px rgba(110,88,84,0.12);}
 .r-1cmwbt1{gap:8px;}
 .r-1d2f490{left:0px;}
 .r-1d5kdc7{flex-direction:column-reverse;}
@@ -164,6 +181,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1iln25a{word-wrap:normal;}
 .r-1inkyih{font-size:17px;}
 .r-1iusvr4{flex-basis:0px;}
+.r-1iww7jx{width:28px;}
 .r-1janqcz{width:16px;}
 .r-1jkjb{margin-left:8px;}
 .r-1kb76zh{margin-right:8px;}
@@ -218,6 +236,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-4gszlv{background-size:cover;}
 .r-4v7adb{height:5px;}
 .r-5oul0u{margin-bottom:8px;}
+.r-5vf7qs{width:188px;}
 .r-60vfwk{min-width:1px;}
 .r-633pao>* {pointer-events:none;}
 .r-633pao{pointer-events:none!important;}
@@ -245,10 +264,12 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-buy8e9{overflow-y:hidden;}
 .r-bv2aro{padding-left:env(safe-area-inset-left);}
 .r-c68hjy{color:rgba(161,161,161,1.00);}
+.r-cfp7ip{width:60px;}
 .r-cpa5s6{scroll-snap-align:start;}
 .r-cqee49{color:rgba(0,0,0,1.00);}
 .r-dkge59{background-color:rgba(170,184,194,1.00);}
 .r-dnmrzs{max-width:100%;}
+.r-e1k2in{right:16px;}
 .r-eafdt9{transition-duration:0.15s;}
 .r-ebwn4k{animation-name:r-q67da2;}
 .r-ehq7j7{background-size:contain;}
@@ -276,6 +297,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-mfh4gg{scroll-snap-type:x mandatory;}
 .r-mhe3cw{z-index:10;}
 .r-mro3nb{background-color:rgba(21,23,24,1.00);}
+.r-mvut41{background-color:rgba(255,100,132,1.00);}
 .r-n6v787{font-size:13px;}
 .r-o4n3w5{width:23px;}
 .r-orgf3d{opacity:0;}
@@ -288,12 +310,14 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-s62m2j{animation-timing-function:cubic-bezier(0.47, 0, 0.745, 0.715);}
 .r-sfbmgh{z-index:9999;}
 .r-so7y2g{line-height:64px;}
+.r-tceitz{left:16px;}
 .r-tsynxw{text-transform:uppercase;}
 .r-u6sd8q{background-repeat:no-repeat;}
 .r-u8s1d{position:absolute;}
 .r-u92y06{background-color:rgba(255,165,0,1.00);}
 .r-ubezar{font-size:16px;}
 .r-uho16t{font-size:34px;}
+.r-uvuy5l{height:60px;}
 .r-vacyoi{padding-bottom:64px;}
 .r-van48c{caret-color:transparent;}
 .r-vboj7i{top:-7px;}
@@ -319,5 +343,9 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 @keyframes r-1pzkwqh{0%{transform:translateY(100%);}100%{transform:translateY(0%);}}
 @keyframes r-imtty0{0%{opacity:0;}100%{opacity:1;}}
 @keyframes r-q67da2{0%{transform:translateX(-100%);}100%{transform:translateX(400%);}}
-@keyframes r-t2lo5v{0%{opacity:1;}100%{opacity:0;}}</style><style id="expo-generated-fonts">@font-face{font-family:"ionicons";src:url("/nua-telegram/assets/_node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf");font-display:auto}</style><link rel="preload" href="/nua-telegram/assets/_node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf" as="font" crossorigin="" /><link rel="icon" href="/nua-telegram/favicon.ico"/><script type="module">globalThis.__EXPO_ROUTER_HYDRATE__=true;</script></head><body><div id="root"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx" style="flex:1;background-color:rgba(248,246,246,1.00);width:100%;max-width:480px;align-self:center"><div style="position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;visibility:hidden"></div><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-1p0dtai r-1d2f490 r-u8s1d r-zchlnj r-ipm5af" style="background-color:rgba(242,242,242,1.00);display:flex"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0" style="background-color:rgba(248,246,246,1.00)"><!--$--><div class="css-g5y9jx" style="flex:1;background-color:rgba(248,246,246,1.00);padding-top:48px;padding-bottom:0px;justify-content:center;padding-right:20px;padding-left:20px"><div class="css-g5y9jx" style="box-shadow:0px 5px 12px rgba(121,103,106,0.08);background-color:rgba(255,255,255,1.00);border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-right-radius:24px;border-bottom-left-radius:24px;border-top-width:1px;border-right-width:1px;border-bottom-width:1px;border-left-width:1px;border-top-color:rgba(255,255,255,0.80);border-right-color:rgba(255,255,255,0.80);border-bottom-color:rgba(255,255,255,0.80);border-left-color:rgba(255,255,255,0.80);padding-left:24px;padding-right:24px;padding-top:24px;padding-bottom:24px;align-items:center;gap:14px"><div class="css-g5y9jx" style="height:58px;width:58px;border-top-left-radius:29px;border-top-right-radius:29px;border-bottom-right-radius:29px;border-bottom-left-radius:29px;background-color:rgba(255,224,232,1.00);align-items:center;justify-content:center"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size:25px;color:rgba(255,82,124,1.00);font-family:ionicons;font-weight:normal;font-style:normal"></div></div><div dir="auto" class="css-146c3p1" style="color:rgba(40,40,40,1.00);letter-spacing:-0.3px;font-size:21px;line-height:27px;font-weight:500;text-align:center">Кажется, мы свернули</div><div dir="auto" class="css-146c3p1" style="letter-spacing:-0.3px;color:rgba(113,105,113,1.00);text-align:center;font-size:14px;line-height:21px">Эта страница не найдена. Вернёмся к твоему пространству заботы.</div><button aria-label="В NUA" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73" style="min-height:60px;padding-right:18px;padding-left:18px;padding-top:12px;padding-bottom:12px;border-top-left-radius:34px;border-top-right-radius:34px;border-bottom-right-radius:34px;border-bottom-left-radius:34px;overflow-x:hidden;overflow-y:hidden;opacity:1;justify-content:center;align-items:center;background-color:rgba(255,224,232,1.00);align-self:stretch;margin-top:4px;transform:scale(1)" type="button"><div dir="auto" class="css-146c3p1" style="font-size:16px;line-height:21px;letter-spacing:-0.3px;font-weight:500;text-align:center;color:rgba(175,40,81,1.00)">В NUA</div></button></div></div><!--/$--></div></div></div></div></div></div><!--/$--></div></div><script src="/nua-telegram/_expo/static/js/web/entry-348518833417ecfc1d80b64e05cad739.js" defer></script>
+@keyframes r-t2lo5v{0%{opacity:1;}100%{opacity:0;}}</style><style id="expo-generated-fonts">@font-face{font-family:"ionicons";src:url("/nua-telegram/assets/_node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf");font-display:auto}
+@font-face{font-family:"InterTight-Regular";src:url("/nua-telegram/assets/assets/yoz/fonts/InterTight-Regular.0ffea54aeb7de8c63f9d8ef296573c93.ttf");font-display:auto}
+@font-face{font-family:"InterTight-Medium";src:url("/nua-telegram/assets/assets/yoz/fonts/InterTight-Medium.9aeb2a9381c7c03bd80522e66b38cf9d.ttf");font-display:auto}
+@font-face{font-family:"InterTight-SemiBold";src:url("/nua-telegram/assets/assets/yoz/fonts/InterTight-SemiBold.03ee1a11df11abe833024a21bac118de.ttf");font-display:auto}</style><link rel="preload" href="/nua-telegram/assets/_node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf" as="font" crossorigin="" /><link rel="preload" href="/nua-telegram/assets/assets/yoz/fonts/InterTight-Regular.0ffea54aeb7de8c63f9d8ef296573c93.ttf" as="font" crossorigin="" /><link rel="preload" href="/nua-telegram/assets/assets/yoz/fonts/InterTight-Medium.9aeb2a9381c7c03bd80522e66b38cf9d.ttf" as="font" crossorigin="" /><link rel="preload" href="/nua-telegram/assets/assets/yoz/fonts/InterTight-SemiBold.03ee1a11df11abe833024a21bac118de.ttf" as="font" crossorigin="" /><link rel="icon" href="/nua-telegram/favicon.ico"/><script type="module">globalThis.__EXPO_ROUTER_HYDRATE__=true;</script><link rel="preload" href="/nua-telegram/_expo/static/css/pink-light-29ce469ccc7f1ab564be8321b3c0a02d.css" as="style">
+<link rel="stylesheet" href="/nua-telegram/_expo/static/css/pink-light-29ce469ccc7f1ab564be8321b3c0a02d.css"></head><body><div id="root"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx" style="flex:1;background-color:rgba(248,246,246,1.00);width:100%;max-width:480px;align-self:center"><div style="position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;visibility:hidden"></div><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-1p0dtai r-1d2f490 r-u8s1d r-zchlnj r-ipm5af" style="background-color:rgba(242,242,242,1.00);display:flex"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0" style="background-color:rgba(248,246,246,1.00)"><!--$--><div class="css-g5y9jx" style="flex:1;background-color:rgba(248,246,246,1.00);padding-top:48px;padding-bottom:0px;justify-content:center;padding-right:20px;padding-left:20px"><div class="css-g5y9jx" style="box-shadow:0px 5px 12px rgba(121,103,106,0.08);background-color:rgba(255,255,255,1.00);border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-right-radius:24px;border-bottom-left-radius:24px;border-top-width:1px;border-right-width:1px;border-bottom-width:1px;border-left-width:1px;border-top-color:rgba(255,255,255,0.80);border-right-color:rgba(255,255,255,0.80);border-bottom-color:rgba(255,255,255,0.80);border-left-color:rgba(255,255,255,0.80);padding-left:24px;padding-right:24px;padding-top:24px;padding-bottom:24px;align-items:center;gap:14px"><div class="css-g5y9jx" style="height:58px;width:58px;border-top-left-radius:29px;border-top-right-radius:29px;border-bottom-right-radius:29px;border-bottom-left-radius:29px;background-color:rgba(255,224,232,1.00);align-items:center;justify-content:center"><div dir="auto" class="css-146c3p1 r-lrvibr" style="font-size:25px;color:rgba(255,82,124,1.00);font-family:ionicons;font-weight:normal;font-style:normal"></div></div><div dir="auto" class="css-146c3p1" style="color:rgba(40,40,40,1.00);letter-spacing:-0.3px;font-size:21px;line-height:27px;font-weight:500;text-align:center">Кажется, мы свернули</div><div dir="auto" class="css-146c3p1" style="letter-spacing:-0.3px;color:rgba(113,105,113,1.00);text-align:center;font-size:14px;line-height:21px">Эта страница не найдена. Вернёмся к твоему пространству заботы.</div><button aria-label="В NUA" role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73" style="min-height:60px;padding-right:18px;padding-left:18px;padding-top:12px;padding-bottom:12px;border-top-left-radius:34px;border-top-right-radius:34px;border-bottom-right-radius:34px;border-bottom-left-radius:34px;overflow-x:hidden;overflow-y:hidden;opacity:1;justify-content:center;align-items:center;background-color:rgba(255,224,232,1.00);align-self:stretch;margin-top:4px;transform:scale(1)" type="button"><div dir="auto" class="css-146c3p1" style="font-size:16px;line-height:21px;letter-spacing:-0.3px;font-weight:500;text-align:center;color:rgba(175,40,81,1.00)">В NUA</div></button></div></div><!--/$--></div></div></div></div></div></div><!--/$--></div></div><script src="/nua-telegram/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/nua-telegram/_expo/static/js/web/__common-2ddc6738ad847114c1d53205da1d67e0.js" defer></script><script src="/nua-telegram/_expo/static/js/web/entry-94a37430a939a2eb5bd29e2b15b09c1f.js" defer></script>
 </body></html>

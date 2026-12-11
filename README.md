@@ -1,4 +1,5 @@
-# NUA Telegram demo
+# YÖZ Telegram Mini App
 
-This repository contains only the compiled public web demo. Source development is maintained separately.
-All profile, onboarding, shelf and diary data stays in the viewer's browser. No backend, SMS, Telegram identity authentication, external AI or OCR is included. Use fictional answers for testing.
+[Открыть демо YÖZ](https://miroslavtitoo.github.io/nua-telegram/)
+
+Здесь опубликована веб-сборка для просмотра дизайна в Telegram и в браузере. В демо профиль и записи сохраняются на устройстве. После знакомства для входа можно указать вымышленный номер телефона. Сайт не отправляет SMS.
